@@ -6,103 +6,112 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
-    <title>McDonald's: Burgers,Fries & More</title>
+    
+    <!-- CHANGE: Updated the title to clarify this is a demo project -->
+    <title>McDonald's Website Clone - Demo Project</title>
+    
     <link rel="icon" type="image/x-icon" href="./img/favicon.png">
-  </head>
+</head>
 
-    <body>
-      <header>
+<body>
+    
+    <!-- CHANGE: Added a very prominent demo banner at the top -->
+    <div class="demo-banner">
+        <strong>⚠️ THIS IS A DEMO WEBSITE FOR LEARNING PURPOSES ONLY.</strong> This is not the real McDonald's site. Please do not enter any real personal information.
+    </div>
+
+    <header>
         <nav class="navbar navbar-expand-lg navbar-light bg-light">
-          <div class="container-fluid">
-            <a href="https://www.mcdonalds.com/us/en-us.html">
-              <img class="img-fluid" src="./img/logo.jpg" alt="">
-           </a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle nav-link active   href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                      Our Menu
-                    </a>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                      <li><a class="dropdown-item" href="#">Action</a></li>
-                      <li><a class="dropdown-item" href="#">Another action</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+            <div class="container-fluid">
+                <!-- Linking to the official site is fine for a demo -->
+                <a href="https://www.mcdonalds.com/us/en-us.html" target="_blank" rel="noopener noreferrer">
+                    <img class="img-fluid" src="./img/logo.jpg" alt="McDonald's Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle nav-link active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Our Menu
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Download App</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">My Mcdonalds Review</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#" tabindex="-1" aria-disabled="true">Exclusive deals</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#" tabindex="-1" aria-disabled="true">About our Food</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#" tabindex="-1" aria-disabled="true">locate</a>
+                        </li>
                     </ul>
-                  </li>
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Download App</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" href="#">My Mcdonalds Review</a>
-              </li>
-             
-              <li class="nav-item">
-                <a class="nav-link active" href="#" tabindex="-1" aria-disabled="true">Exclusive deals</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" href="#" tabindex="-1" aria-disabled="true">About our Food</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" href="#" tabindex="-1" aria-disabled="true">locate</a>
-              </li>
-            </ul>
-            <div class="d-flex">
-              
-              <button class="btn btn-warning " onclick="show()" type="submit">Order now</button> <!-- js button -->
+                    <div class="d-flex">
+                        <!-- CHANGE: Updated onclick to call a more descriptive function -->
+                        <button class="btn btn-warning " onclick="showOrderAlert()" type="submit">Order now</button>
+                    </div>
+                </div>
             </div>
-          </div>
-        </div>
-      </nav>
+        </nav>
     </header>
-  
-  
-        <div class="container box">
-          <div class="row mt-5">
-              <div class="col-md-8">
-                  <img class="img-fluid" src="./img/2back.jpg" alt="">
-              </div>
-              <div class="col-md-4">
-                  <h1 class="title">Free Fries Now. Free McDonald’s Later.*</h1>
-                  <p class="para-1">Get free large Fries when you download the McDonald’s app and join MyMcDonald’s Rewards. Then, unlock free McDonald’s faves only in the app with  <a href="#">1500 bonus</a> points after your first purchase.</p>
-                  <p class="para-2">Get free large Fries when you download the McDonald’s app and join MyMcDonald’s Rewards. Then, unlock free McDonald’s faves only in the app with 1500 bonus points after your first purchase. *Offer valid 1x thru the last day of the month for first time app users at participating McDonald's until 10/31/22. May take up to 48 hours to appear in your deals. Free Loyalty Reward Points valid 1x thru 12/31/22 for first time MyMcDonald’s Rewards users. Program available only at participating McDonald’s. Excludes delivery. McD app download and registration required.</p>
-                  <button onclick="download()" type="button" class="btn btn-warning">Download the App</button>
-              </div>
-          </div>
-      </div>
-  
-      <!--section-3-->
-      <div class="container  box">
-          <div class="row mt-5">
-              <div class="col-md-8">
-                  <img class="img-fluid" src="./img/4back.jpg" alt="">
-              </div>
-              <div class="col-md-4">
-                  <h1 class="title">Lead The Change</h1>
-                  <p class="para-1">To all those feeding and fostering community by embracing your passion, apply for a chance to be a McDonald’s® Black & Positively Golden® Change Leader and ignite your story. Whether you are an activist, financial guru, artist or creator, McDonald’s is empowering those who are leading change.</p>
-                  <button type="button" class="btn btn-warning mt-4">Order McDelivery Now</button>
-              </div>
-          </div>
-      </div>
-  
-      <div class="container  box">
-          <div class="row mt-5">
-              <div class="col-md-8">
-                  <img class="img-fluid" src="./img/5back.jpg" alt="">
-              </div>
-              <div class="col-md-4">
-                  <h1 class="title">Your Story Deserves a Hollywood Ending</h1>
-                  <p class="para1">Latinos have stories to tell, yet they make up less than 1% of the ones told in Hollywood. As a champion of the Hispanic community McDonald’s wants to help change that. With <a style="font-weight:700;color: black; text-decoration: none;"  href="#">Spotlight</a> Dorado, McDonald’s is giving aspiring Latino filmmakers a chance to participate in a short film competition. Aspiring filmmakers will bring their vision to life having their story produced into a short film with invaluable mentorship from renowned industry leaders and a chance to showcase their film in film festivals around the country.</p>
-                  <p class="para-2">*Mobile Order & Pay at participating McDonald’s.</p>
-                  <button type="button" class="btn btn-warning mt-5">Get App Deals</button>
-              </div>
-          </div>
-      </div>
 
-      <div class="container  box">
+    <div class="container box">
+        <div class="row mt-5">
+            <div class="col-md-8">
+                <img class="img-fluid" src="./img/2back.jpg" alt="">
+            </div>
+            <div class="col-md-4">
+                <h1 class="title">Free Fries Now. Free McDonald’s Later.*</h1>
+                <p class="para-1">Get free large Fries when you download the McDonald’s app and join MyMcDonald’s Rewards. Then, unlock free McDonald’s faves only in the app with <a href="#">1500 bonus</a> points after your first purchase.</p>
+                <p class="para-2">Get free large Fries when you download the McDonald’s app and join MyMcDonald’s Rewards. Then, unlock free McDonald’s faves only in the app with 1500 bonus points after your first purchase. *Offer valid 1x thru the last day of the month for first time app users at participating McDonald's until 10/31/22. May take up to 48 hours to appear in your deals. Free Loyalty Reward Points valid 1x thru 12/31/22 for first time MyMcDonald’s Rewards users. Program available only at participating McDonald’s. Excludes delivery. McD app download and registration required.</p>
+                <!-- CHANGE: Updated onclick to call a more descriptive function -->
+                <button onclick="showDownloadAlert()" type="button" class="btn btn-warning">Download the App</button>
+            </div>
+        </div>
+    </div>
+
+    <!--section-3-->
+    <div class="container box">
+        <div class="row mt-5">
+            <div class="col-md-8">
+                <img class="img-fluid" src="./img/4back.jpg" alt="">
+            </div>
+            <div class="col-md-4">
+                <h1 class="title">Lead The Change</h1>
+                <p class="para-1">To all those feeding and fostering community by embracing your passion, apply for a chance to be a McDonald’s® Black & Positively Golden® Change Leader and ignite your story. Whether you are an activist, financial guru, artist or creator, McDonald’s is empowering those who are leading change.</p>
+                <button type="button" class="btn btn-warning mt-4">Order McDelivery Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container box">
+        <div class="row mt-5">
+            <div class="col-md-8">
+                <img class="img-fluid" src="./img/5back.jpg" alt="">
+            </div>
+            <div class="col-md-4">
+                <h1 class="title">Your Story Deserves a Hollywood Ending</h1>
+                <p class="para1">Latinos have stories to tell, yet they make up less than 1% of the ones told in Hollywood. As a champion of the Hispanic community McDonald’s wants to help change that. With <a style="font-weight:700;color: black; text-decoration: none;" href="#">Spotlight</a> Dorado, McDonald’s is giving aspiring Latino filmmakers a chance to participate in a short film competition. Aspiring filmmakers will bring their vision to life having their story produced into a short film with invaluable mentorship from renowned industry leaders and a chance to showcase their film in film festivals around the country.</p>
+                <p class="para-2">*Mobile Order & Pay at participating McDonald’s.</p>
+                <button type="button" class="btn btn-warning mt-5">Get App Deals</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container box">
         <div class="row mt-5">
             <div class="col-md-8">
                 <img class="img-fluid" src="./img/6back.jpg" alt="">
@@ -116,232 +125,145 @@
         </div>
     </div>
 
-    <div class="container  box">
-      <div class="row mt-5">
-          <div class="col-md-8">
-              <img class="img-fluid" src="./img/7back.jpg" alt="">
-          </div>
-          <div class="col-md-4">
-              <h1 class="title">Deals for Days</h1>
-              <p class="para1">Get <a href="#">exclusive deals</a> on your McDonald’s favorites in the app with contactless Mobile Order & Pay* and convenient Drive Thru or Curbside pickup.</p>
-              <p class="para-2">*Mobile Order & Pay at participating McDonald’s.</p>
-              <button type="button" class="btn btn-warning mt-5">Get App Deals</button>
-          </div>
-      </div>
-  </div>
-  
-      <!--footer -->
-  
-      <div class="container box">
-  
-          <footer style="background-color: #fff;">
-            <div class="container p-4">
-              <div class="row">
-                <div class="col-lg-3 col-md-6 mb-4">
-                  <h5 class="mb-3" style="font-weight: bolder; color:black;">About Us</h5>
-                  <ul class="list-unstyled mb-0">
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">About Us</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Our History</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Leadership Team</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;">Values In Action</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;">Franchise Info</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;"> Recalls & Alerts</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;"> Real Estate</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;"> Digital Accessability</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;"> Investor Relations</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;"> News & Notifications</a>
-                    </li>
-                    
-                  </ul>
-                </div>
-                <div class="col-lg-3 col-md-6 mb-4">
-                  <h5 class="mb-3" style="font-weight: bolder; color: black;">Services</h5>
-                  <ul class="list-unstyled mb-0">
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Services</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Wi-Fi</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Gift Cards</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;">PlayPlaces & Parties</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">McDelivery®</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Mobile Order & Pay</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Trending Now</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">McDonald’s Merchandise</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Family Fun Hub</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">McDonald’s Rewards</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">McCafé®</a>
-                    </li>
-                  </ul>
-                </div>
-  
-                <div class="col-lg-3 col-md-6 mb-4">
-                  <h5 class="mb-3" style="font-weight: bolder; color: black;">Community</h5>
-                  <ul class="list-unstyled mb-0">
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Community</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">HACER® Scholarships <br> for Hispanic Students</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Ronald McDonald House <br> Charities</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;">McDonald’s Asian Pacific <br> American</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">McDonald’s International</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Black and Positively <br> Golden</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">McDonald’s LGBTQ+</a>
-                    </li>
-                  </ul>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 mb-4">
-                  <h5 class="mb-3" style="font-weight: bolder; color: black;">Contact Us</h5>
-                  <ul class="list-unstyled mb-0">
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Contact Us</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Gift Card FAQs</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Donations</a>
-                    </li>
-                    <li>
-                      <a class="link-style" href="#!" style="color: #000000;">Employment</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Restaurant Feedback</a>
-                    </li>
-                    <li class="mb-1">
-                      <a class="link-style" href="#!" style="color: #000000;">Frequently Asked<br> Questions</a>
-                    </li>
-                  </ul>
-              </div>
+    <div class="container box">
+        <div class="row mt-5">
+            <div class="col-md-8">
+                <img class="img-fluid" src="./img/7back.jpg" alt="">
             </div>
-            <div class="row">
-                  <div class="col-md-4">
-                      <ul class="social-media">
-                          <li class="mx-2"><img class="sm-icon" src="./img/facebook.png"></li>
-                          <li class="mx-2"><img class="sm-icon" src="./img/instagram.png"></li>
-                          <li class="mx-2"><img class="sm-icon" src="./img/spotify.png"></li>
-                          <li class="mx-2"><img class="sm-icon" src="./img/tumblr.png"></li>
-                          <li class="mx-2"><img class="sm-icon" src="./img/youtube.png"></li>
-                          <li class="mx-2"><img class="sm-icon" src="./img/twitter.png"></li>
-                      </ul>
-                  </div>
-  
-                  <div class="offset-md-2 col-md-6">
-                      <ul class="social-media">
-                          <li class="mx-2"><img class="sm-icon" src="./img/google_play_badge.png" alt=""></li>
-                          <li class="mx-2"><img src="./img/app_store_badge.png" alt=""></li>
-                      </ul>          
-                  </div>   
+            <div class="col-md-4">
+                <h1 class="title">Deals for Days</h1>
+                <p class="para1">Get <a href="#">exclusive deals</a> on your McDonald’s favorites in the app with contactless Mobile Order & Pay* and convenient Drive Thru or Curbside pickup.</p>
+                <p class="para-2">*Mobile Order & Pay at participating McDonald’s.</p>
+                <button type="button" class="btn btn-warning mt-5">Get App Deals</button>
             </div>
-            <hr>
-            
-            <div class="row">
-              <div class="col-md-9 col-xs-12">
-                <ul class="copyright">
-                  <div class="row">
-                    <div class="col-md-3 col-sm-4">
-                      <li class="footer-text mb-2">Privacy (Updated)</li>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6">
-                      <li class="footer-text mb-2">California Privacy Notice</li>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6">
-                      <li class="footer-text mb-2">Terms & Conditions</li>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6">
-                      <li class="footer-text mb-2">Digital Accessibility</li>
-                    </div>
-                    <div class="col-md-3 col-sm-4 col-xs-6">
-                      <li class="footer-text mb-2">Do Not Sell My Personal Information</li>
-                    </div>
-                    <div class="col-md-3 col-sm-4">
-                      <li class="footer-text mb-2">Cookie Settings</li>
-                    </div>
-                  </div>
-                </ul>
-              </div>
-              <div class="col-md-3">
-                <img class="logo-footer" src="./img/logo.jpg" alt="logo">
-                <a class="copyright-text" href="#">© 2017 - 2022 McDonald's. All Rights Reserved</a>
-                <p style="font-size:13px;opacity:0.7;text-align:center">
-            This is a frontend UI mini-project created for learning purposes only.
-            No real user data is collected.
-            </p>
-
-              </div>
-            </div>
-          </footer>
         </div>
-        
-  
+    </div>
+
+    <!--footer -->
+
+    <div class="container box">
+
+        <footer style="background-color: #fff;">
+            <div class="container p-4">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5 class="mb-3" style="font-weight: bolder; color:black;">About Us</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">About Us</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Our History</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Leadership Team</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;">Values In Action</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;">Franchise Info</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;"> Recalls & Alerts</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;"> Real Estate</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;"> Digital Accessability</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;"> Investor Relations</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;"> News & Notifications</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5 class="mb-3" style="font-weight: bolder; color: black;">Services</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Services</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Wi-Fi</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Gift Cards</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;">PlayPlaces & Parties</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">McDelivery®</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Mobile Order & Pay</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Trending Now</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">McDonald’s Merchandise</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Family Fun Hub</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">McDonald’s Rewards</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">McCafé®</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5 class="mb-3" style="font-weight: bolder; color: black;">Community</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Community</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">HACER® Scholarships <br> for Hispanic Students</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Ronald McDonald House <br> Charities</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;">McDonald’s Asian Pacific <br> American</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">McDonald’s International</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Black and Positively <br> Golden</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">McDonald’s LGBTQ+</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <h5 class="mb-3" style="font-weight: bolder; color: black;">Contact Us</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Contact Us</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Gift Card FAQs</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Donations</a></li>
+                            <li><a class="link-style" href="#!" style="color: #000000;">Employment</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Restaurant Feedback</a></li>
+                            <li class="mb-1"><a class="link-style" href="#!" style="color: #000000;">Frequently Asked<br> Questions</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <ul class="social-media">
+                            <li class="mx-2"><img class="sm-icon" src="./img/facebook.png"></li>
+                            <li class="mx-2"><img class="sm-icon" src="./img/instagram.png"></li>
+                            <li class="mx-2"><img class="sm-icon" src="./img/spotify.png"></li>
+                            <li class="mx-2"><img class="sm-icon" src="./img/tumblr.png"></li>
+                            <li class="mx-2"><img class="sm-icon" src="./img/youtube.png"></li>
+                            <li class="mx-2"><img class="sm-icon" src="./img/twitter.png"></li>
+                        </ul>
+                    </div>
+
+                    <div class="offset-md-2 col-md-6">
+                        <ul class="social-media">
+                            <li class="mx-2"><img class="sm-icon" src="./img/google_play_badge.png" alt=""></li>
+                            <li class="mx-2"><img src="./img/app_store_badge.png" alt=""></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr>
+
+                <div class="row">
+                    <div class="col-md-9 col-xs-12">
+                        <ul class="copyright">
+                            <div class="row">
+                                <div class="col-md-3 col-sm-4"><li class="footer-text mb-2">Privacy (Updated)</li></div>
+                                <div class="col-md-3 col-sm-4 col-xs-6"><li class="footer-text mb-2">California Privacy Notice</li></div>
+                                <div class="col-md-3 col-sm-4 col-xs-6"><li class="footer-text mb-2">Terms & Conditions</li></div>
+                                <div class="col-md-3 col-sm-4 col-xs-6"><li class="footer-text mb-2">Digital Accessibility</li></div>
+                                <div class="col-md-3 col-sm-4 col-xs-6"><li class="footer-text mb-2">Do Not Sell My Personal Information</li></div>
+                                <div class="col-md-3 col-sm-4"><li class="footer-text mb-2">Cookie Settings</li></div>
+                            </div>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <img class="logo-footer" src="./img/logo.jpg" alt="logo">
+                        <a class="copyright-text" href="#">© 2017 - 2022 McDonald's. All Rights Reserved</a>
+                        <p style="font-size:13px;opacity:0.7;text-align:center">
+                            This is a frontend UI mini-project created for learning purposes only.
+                            No real user data is collected.
+                        </p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
         <script>
-          function show(){
-            alert("Your order placed....")
-          }
-          function display(){
-            alert("www.mcdonalds.com wants to know your location")
-          }
-          function download(){
-            alert("Download Started......")
-          }
-          const orderButton=document.querySelector("#orderButton");
-          orderButton.addEventListener("click",display)
+            // CHANGE: Updated JavaScript functions to be more descriptive about the demo nature
+            function showOrderAlert() {
+                alert("DEMO: This is a simulated action. On a real site, you would proceed to checkout.");
+            }
+            function display() {
+                alert("DEMO: www.mcdonalds.com wants to know your location (This is a simulation).");
+            }
+            function showDownloadAlert() {
+                alert("DEMO: This is a simulated download. You would be redirected to the App Store or Google Play.");
+            }
+            // This listener was for an element that doesn't exist in the HTML (#orderButton), so I've commented it out.
+            // If you add an element with id="orderButton", you can uncomment this.
+            // const orderButton=document.querySelector("#orderButton");
+            // orderButton.addEventListener("click",display)
         </script>
-    
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
 </body>
 </html>
-<<<<<<< HEAD
-
-does this code also have security ? 
-=======
->>>>>>> a13375f7e56d8c468e891b3d3ede20e3abf044e8
